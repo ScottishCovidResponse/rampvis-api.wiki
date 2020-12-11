@@ -18,14 +18,10 @@ dataType:  timeseries / matrix / nc-timeseries / ?
 keywords: ?
 ```
 
-[SK] Propose keyword storing structure:
-key values pair, e.g., `analytics: similarity, source: England`
+### Keyword
 
-```
-source :  scotland / england / ...
-model :  eera / ic /  ... 
-analytics : similarity / uncertainty / ...
-```
+1. Suggestion-1: store keywords as name+values pairs, e.g., `analytics: similarity, source: England, model: eera`
+
 
 ## Page
 
@@ -34,6 +30,6 @@ function:
 data: 
 link: 
 title: 
-what_else: ?
-type_for_group_in_sidebar: 
+type_for_grouping_in_sidebar: 
+what_else:
 ```
