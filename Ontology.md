@@ -3,9 +3,9 @@ Ontology - Data Structure
 ## Vis Function
 
 ```bash
-function: ,
+function: 
 description: 
-type: dashboard / plot / ?,
+type: dashboard / plot / ?
 dataType: timeseries / matrix / nc-timeseries / ?
 ```
 
@@ -22,9 +22,9 @@ keywords: ?
 key values pair, e.g., `analytics: similarity, source: England`
 
 ```
-source :  scotland / england / .... ,
-model :  eera / ic /  .... ,
-analytics : similarity / uncertainty / ...,
+source :  scotland / england / ...
+model :  eera / ic /  ... 
+analytics : similarity / uncertainty / ...
 ```
 
 ## Page
