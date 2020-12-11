@@ -20,7 +20,7 @@ keywords: ?
 
 ### Keyword
 
-1. Suggestion-1: store keywords as name+values pairs, e.g., `analytics: similarity, source: England, model: eera`
+* Suggestion: store keywords as name+values pairs, e.g., `analytics: similarity, source: England, model: eera`
 
 
 ## Page
