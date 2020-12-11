@@ -1,1 +1,1 @@
-Welcome to the rampvis-api wiki!
+- [Ontology](https://github.com/ScottishCovidResponse/rampvis-api/wiki/Ontology)
