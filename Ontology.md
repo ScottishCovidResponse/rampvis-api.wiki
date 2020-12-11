@@ -1,4 +1,4 @@
-# Ontology - Data Structure 
+Ontology - Data Structure 
 
 ## Vis Function
 
