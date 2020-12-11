@@ -19,11 +19,12 @@ keywords: ?
 ```
 
 [SK] Propose keyword storing structure:
-name values pair, e.g., analytics: similarity, source: england, 
-
+name values pair, e.g., analytics: similarity, source: England, 
+```
 source :  scotland / england / .... ,
 model :  eera / ic /  .... ,
 analytics : similarity / uncertainty / ...,
+```
 
 ## Page
 
