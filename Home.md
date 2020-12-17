@@ -1,1 +1,1 @@
-- [Ontology](https://github.com/ScottishCovidResponse/rampvis-api/wiki/Ontology)
+-
